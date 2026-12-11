@@ -1,4 +1,96 @@
 {
-  "version": 1,
-  "novels": []
-}
+  "version": 2,
+  "novels": [
+    {
+      "id": "eternal-tide",
+      "title": "Eternal Tide: The God Who Walked Between Worlds",
+      "author": "Marvel × Naruto × One Piece | Fanfiction",
+      "description": "Born around 5000 BCE in a secluded settlement on ancient Midgard, Eirik is the unacknowledged son of Bor and a mortal woman named Astrid. His previous life has left him with fragments of modern knowledge, a chakra network, the potential for all three forms of Haki, a single Operation Fruit and access to the Akashic Shinobi Archive. His early years are spent learning the limits of his new body, the values of mortal life and the first principles of his powers. Across thousands of years, those powers will unite into Aeternum, an independent authority capable of rivaling the greatest cosmic powers. Yet the beginnings of his journey are small: a riverside hearth, a mother who loves him, and a world he has not yet learned to protect.",
+      "volumes": [
+        {
+          "id": "eternal-tide-volume-01",
+          "title": "Volume I: The Mortal Son"
+        },
+        {
+          "id": "eternal-tide-volume-02",
+          "title": "Volume II: The Forgotten Prince"
+        },
+        {
+          "id": "eternal-tide-volume-03",
+          "title": "Volume III: The Wandering Sage"
+        },
+        {
+          "id": "eternal-tide-volume-04",
+          "title": "Volume IV: The Eternal Woman"
+        },
+        {
+          "id": "eternal-tide-volume-05",
+          "title": "Volume V: Blood of the All-Father"
+        },
+        {
+          "id": "eternal-tide-volume-06",
+          "title": "Volume VI: The Eternal Origin"
+        },
+        {
+          "id": "eternal-tide-volume-07",
+          "title": "Volume VII: Behind the Veil of Time"
+        },
+        {
+          "id": "eternal-tide-volume-08",
+          "title": "Volume VIII: The Age of Men"
+        },
+        {
+          "id": "eternal-tide-volume-09",
+          "title": "Volume IX: The Return of a Forgotten God"
+        },
+        {
+          "id": "eternal-tide-volume-10",
+          "title": "Volume X: Earth's Mightiest Heroes"
+        }
+      ],
+      "chapters": [
+        {
+          "id": "eternal-tide-chapter-01",
+          "volumeId": "eternal-tide-volume-01",
+          "title": "The Forgotten Son of Bor",
+          "type": "text",
+          "text": "The last thing he remembered of his former life was a railway platform. Rainwater ran beneath the edge of the shelter, and the electronic clock above the stairs had stopped at seventeen minutes past nine. He had been thinking about a message he needed to answer when the lights went out. There was no pain that he could remember, no great revelation, and no opportunity to say goodbye. The entire world simply ceased.\n\nFor a long while, he could not tell whether he was asleep. He had no eyelids to open and no lungs with which to breathe. Yet he could remember the rain, the warmth of his own hands, and the faint irritation of a stranger who had been standing too close. Such ordinary details remained when everything else had been taken away. He held on to them because they were the only evidence he had ever existed.\n\nA point of light appeared. It neither illuminated the darkness nor moved toward him, but his attention settled upon it all the same. Something on the othe
+          "url": "",
+          "note": "",
+          "updated": "2026-12-11"
+        },
+        {
+          "id": "eternal-tide-chapter-02",
+          "volumeId": "eternal-tide-volume-01",
+          "title": "The Hearth Beside the River",
+          "type": "text",
+          "text": "The settlement stood where a shallow river bent around a broad tongue of gravel. Its people had built their shelters above the spring flood line, leaving a narrow path through the reeds to the water. There were twenty-seven adults, nine children and several dogs whose usefulness varied according to whether they had been fed. Astrid knew each household by the sound of its morning work. A hammerstone striking flint belonged to Toren. The quarrel between two brothers over a fishing net belonged to nobody in particular, because it happened every week.\n\nEirik learned this world slowly, without any of the dignity he had expected of a reincarnated soul. He could barely hold his head upright. A full stomach was an achievement, sleep was an unpredictable event, and the enormous woman who carried him seemed determined to discuss everything with him whether or not he understood. By the end of his second month he had abandoned the idea of using his time productively. Staying a
+          "url": "",
+          "note": "",
+          "updated": "2026-12-11"
+        },
+        {
+          "id": "eternal-tide-chapter-03",
+          "volumeId": "eternal-tide-volume-01",
+          "title": "The First Winter's Lesson",
+          "type": "text",
+          "text": "By the time Eirik could walk, the river had become an object of fascination and frustration. It carried leaves, branches, fish and fragments of ice past the settlement, seemingly without effort. He could stand beside it for an entire afternoon, watching the current divide around a stone and rejoin itself farther downstream. Astrid found this habit particularly inconvenient because he had not developed a corresponding respect for deep water.\n\n“You may look,” she told him, taking him firmly by the wrist. “You may not follow.”\n\n“Look,” he repeated.\n\n“Exactly.”\n\nHe waited until she turned toward the baskets and took another step. Her hand tightened before he reached the water. There was no escaping a mother's observation Haki, apparently, whether or not she possessed anything supernatural.\n\nHe was beginning to acquire enough of the local language to form sentences. He had also discovered that his mouth could not always reproduce the words he wanted to use. It w
+          "url": "",
+          "note": "",
+          "updated": "2026-12-11"
+        },
+        {
+          "id": "eternal-tide-chapter-04",
+          "volumeId": "eternal-tide-volume-01",
+          "title": "The Boy Who Counted Seasons",
+          "type": "text",
+          "text": "Four winters passed before Eirik could perform a task that satisfied both Astrid and himself. The task was carrying water. He had wanted something more impressive, but Astrid considered a boy who could bring a full vessel home without spilling half its contents to be a useful member of her household. Eirik found himself appreciating the difficulty. The clay pot was heavy, the path uneven, and the easiest way to balance the load was not the one he would have chosen by looking at it.\n\nThe settlement had grown. Two families had arrived from farther upriver, and Toren had built a new shelter beside the communal hearth. A bad fishing season had convinced the elders to clear a patch of ground near the south bank. They planted grain brought by travelers and argued endlessly about the best depth for the seeds.\n\nEirik was fascinated by the arguments. He had vague memories of modern agriculture, but knowing that crops needed nutrients and adequate drainage was not equivale
+          "url": "",
+          "note": "",
+          "updated": "2026-12-11"
+        },
+        {
+          "id": "eternal-tide-chapter-05",
+          "volumeId": "eternal-tide-volume-01",
+          "title": "A Hunter's Apprentice",
+          "type": "text",
